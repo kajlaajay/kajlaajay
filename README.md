@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Ajay Kajla
 
-<!--
-**kajlaajay/kajlaajay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance full-stack developer in Delhi, India, working remotely since 2015.
 
-Here are some ideas to get you started:
+- Web: Laravel, React, Node.js, WordPress, Shopify
+- Mobile: Flutter, Kotlin
+- Automation: n8n and AI workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I help with
+
+- [Rescuing AI-built apps](https://ajaykajla.in/ai-app-rescue)
+- [n8n automation](https://ajaykajla.in/ai-automation/n8n-automation)
+- [White label development for agencies](https://ajaykajla.in/white-label)
+
+## My own tools
+
+- [ImageShift](https://ajaykajla.in/products-imageshift): converts images in your browser
+
+[Website](https://ajaykajla.in) · [Blog](https://ajaykajla.in/blog) · [LinkedIn](https://www.linkedin.com/in/ajay-kajla-webdev/)
